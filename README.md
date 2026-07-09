@@ -9,6 +9,7 @@ Interface web do sistema de notificação financeira automática via WhatsApp.
 - Registro de transações com suporte a parcelamento
 - Visualização de parcelas vencendo em breve
 - Conexão com conta bancária via Pluggy (Open Finance)
+- Classificação automática de transações por IA (Google Gemini)
 
 ## 🛠️ Tecnologias
 
@@ -31,9 +32,9 @@ Interface web do sistema de notificação financeira automática via WhatsApp.
 
 ## 🔗 Backend
 
-Este projeto consome a API do repositório:
 https://github.com/liliansantana690-byte/financeiro-saas
 
 ## 👩‍💻 Autora
 
-Lilian Santana — estudante de Engenharia de Software
+Lilian Santana — Estudante de Engenharia de Software
+GitHub: github.com/liliansantana690-byte
